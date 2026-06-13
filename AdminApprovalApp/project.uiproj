@@ -1,0 +1,10 @@
+{
+  "ProjectType": "WebApp",
+  "WebAppSettings": {
+    "AppId": "IDe3e0f20d57da4507bdcc52c91d204c18",
+    "IsCoreProject": true
+  },
+  "Name": "AdminApprovalApp",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

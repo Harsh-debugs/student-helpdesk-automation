@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "StudentHelpdeskProcessor",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "7cb320ad-eb42-4d02-b9ea-e34e4dcc9dfd",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "StudentHelpdeskProcessor",
+      "description": null
+    },
+    "locks": [],
+    "key": "e517895b-2fdb-4f2e-aba9-11725c0dd2d6"
+  }
+}

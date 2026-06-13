@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "MailResponseAgent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "57b2d29c-9fb8-49f6-9482-4bb03228828e",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "MailResponseAgent",
+      "description": null
+    },
+    "locks": [],
+    "key": "a707fdb9-592b-4883-87b7-c538f7117b6f"
+  }
+}

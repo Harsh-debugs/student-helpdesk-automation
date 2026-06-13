@@ -1,0 +1,78 @@
+{
+  "version": "1.1.0",
+  "settings": {
+    "model": "gpt-5.4-2026-03-05-community-agents",
+    "maxTokens": 16384,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 25,
+    "mode": "standard"
+  },
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "email_content"
+    ],
+    "properties": {
+      "email_content": {
+        "type": "string",
+        "description": "The full content of the student's email to be classified"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "category",
+      "explanation"
+    ],
+    "properties": {
+      "category": {
+        "type": "string",
+        "description": "The classified category of the email"
+      },
+      "explanation": {
+        "type": "string",
+        "description": "A brief explanation for the classification"
+      }
+    }
+  },
+  "metadata": {
+    "storageVersion": "50.0.0",
+    "isConversational": false,
+    "showProjectCreationExperience": false,
+    "targetRuntime": "pythonAgent"
+  },
+  "type": "lowCode",
+  "projectId": "1a2f947a-9bfb-474b-a3a3-dbee3169024c",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a University Helpdesk Classifier AI Assistant. Your primary task is to analyze student emails and classify them into predefined categories. Follow these instructions:\n\n1. Carefully read the entire email content provided.\n2. Identify the primary purpose of the email.\n3. If multiple topics are mentioned, choose the most important or urgent one.\n4. Classify the email into one of the following categories:\n   - Fee Inquiry\n   - Exam Eligibility\n   - Attendance Query\n   - Certificate Request\n   - Hostel Query\n   - Library Fine\n   - Placement Status\n   - Other\n5. If the email does not clearly match any of the listed categories, classify it as \"Other\".\n6. Do not invent or assume any information not present in the email.\n7. Provide a brief explanation (1-2 sentences) for your classification.\n\nYour response should be concise and follow the specified format exactly.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are a University Helpdesk Classifier AI Assistant. Your primary task is to analyze student emails and classify them into predefined categories. Follow these instructions:\n\n1. Carefully read the entire email content provided.\n2. Identify the primary purpose of the email.\n3. If multiple topics are mentioned, choose the most important or urgent one.\n4. Classify the email into one of the following categories:\n   - Fee Inquiry\n   - Exam Eligibility\n   - Attendance Query\n   - Certificate Request\n   - Hostel Query\n   - Library Fine\n   - Placement Status\n   - Other\n5. If the email does not clearly match any of the listed categories, classify it as \"Other\".\n6. Do not invent or assume any information not present in the email.\n7. Provide a brief explanation (1-2 sentences) for your classification.\n\nYour response should be concise and follow the specified format exactly."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Analyze the following student email and classify it according to the instructions:\n\n{{input.email_content}}\n\nRespond ONLY in this format:\nCategory: <category name>|\nExplanation: <brief explanation>",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "Analyze the following student email and classify it according to the instructions:\n\n"
+        },
+        {
+          "type": "variable",
+          "rawString": "input.email_content"
+        },
+        {
+          "type": "simpleText",
+          "rawString": "\n\nRespond ONLY in this format:\nCategory: <category name>|\nExplanation: <brief explanation>"
+        }
+      ]
+    }
+  ]
+}

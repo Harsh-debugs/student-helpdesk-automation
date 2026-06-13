@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "DataExtractionAgent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "50e76bad-82f6-45ea-9ca8-042ed75bfbbd",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "DataExtractionAgent",
+      "description": null
+    },
+    "locks": [],
+    "key": "a2d04085-b3ea-4a4b-8461-75ae4766bd6a"
+  }
+}

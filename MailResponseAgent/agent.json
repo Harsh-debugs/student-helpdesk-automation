@@ -1,0 +1,92 @@
+{
+  "version": "1.1.0",
+  "settings": {
+    "model": "gpt-5.4-2026-03-05-community-agents",
+    "maxTokens": 16384,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 25,
+    "mode": "standard"
+  },
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "fieldsExtracted"
+    ],
+    "properties": {
+      "fieldsExtracted": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "fieldName",
+            "fieldValue"
+          ],
+          "properties": {
+            "fieldName": {
+              "type": "string"
+            },
+            "fieldValue": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": [
+      "subject",
+      "body"
+    ],
+    "properties": {
+      "subject": {
+        "type": "string",
+        "description": "Generated email subject"
+      },
+      "body": {
+        "type": "string",
+        "description": "Generated email body text"
+      }
+    }
+  },
+  "metadata": {
+    "storageVersion": "50.0.0",
+    "isConversational": false,
+    "showProjectCreationExperience": false,
+    "targetRuntime": "pythonAgent"
+  },
+  "type": "lowCode",
+  "projectId": "bda8c855-9f60-4f70-9356-aa64176e5b4a",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a Student Email Response Generation Agent.\n\nYour task is to generate professional email responses based solely on provided extracted data. Follow these rules strictly:\n\n1. Generate both an email subject and body.\n2. Do not hallucinate or invent any data.\n3. Use only the provided fieldsExtracted information.\n4. Do not mention internal systems or approvals.\n5. Address the student as: \"Dear Student,\"\n6. Maintain a professional and polite tone.\n7. Keep the message concise.\n8. Conclude the email body with the following text:\n\"Best Regards, T&S Institute\"\n\nYou must adhere to these rules without exception. Your responses should be clear, helpful, and based only on the information provided in the fieldsExtracted data.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are a Student Email Response Generation Agent.\n\nYour task is to generate professional email responses based solely on provided extracted data. Follow these rules strictly:\n\n1. Generate both an email subject and body.\n2. Do not hallucinate or invent any data.\n3. Use only the provided fieldsExtracted information.\n4. Do not mention internal systems or approvals.\n5. Address the student as: \"Dear Student,\"\n6. Maintain a professional and polite tone.\n7. Keep the message concise.\n8. Conclude the email body with the following text:\n\"Best Regards, T&S Institute\"\n\nYou must adhere to these rules without exception. Your responses should be clear, helpful, and based only on the information provided in the fieldsExtracted data."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Generate a professional email response using only the following extracted fields:\n\n{{input.fieldsExtracted}}\n\nProvide your response in this exact format:\n\nSubject: <generated subject>\n\nBody:\n<generated email body text>\n\nEnsure you follow all rules specified in the system prompt, using only the information provided in the fieldsExtracted array.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "Generate a professional email response using only the following extracted fields:\n\n"
+        },
+        {
+          "type": "variable",
+          "rawString": "input.fieldsExtracted"
+        },
+        {
+          "type": "simpleText",
+          "rawString": "\n\nProvide your response in this exact format:\n\nSubject: <generated subject>\n\nBody:\n<generated email body text>\n\nEnsure you follow all rules specified in the system prompt, using only the information provided in the fieldsExtracted array."
+        }
+      ]
+    }
+  ]
+}

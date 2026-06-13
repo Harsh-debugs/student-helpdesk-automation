@@ -1,0 +1,44 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "AdminApprovalApp",
+    "kind": "app",
+    "type": "workflow Action",
+    "apiVersion": "apps.uipath.com/v1",
+    "projectKey": "1e63af6b-ae79-499b-a022-d84568759ae1",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "AdminApprovalApp",
+        "kind": "appVersion"
+      },
+      {
+        "name": "AdminApprovalApp",
+        "kind": "process"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "AdminApprovalApp",
+      "description": null,
+      "type": "workflow Action",
+      "version": null,
+      "appSystemName": null,
+      "appVersionRef": {
+        "key": "0c2fc820-0bd4-448b-b3ff-16883821c206"
+      },
+      "codeBehindProcess": {
+        "key": "703eee0a-b76f-42f6-b0b2-20eed7d0599c"
+      },
+      "actionSchema": null
+    },
+    "locks": [],
+    "key": "f6edffab-459c-4892-bb29-da7e4b759d9e"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "type": "agent",
+      "uniqueId": "24424ee8-aaa4-4310-a670-1fd800c05716",
+      "input": {
+        "type": "object",
+        "properties": {
+          "fieldsExtracted": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "fieldName": {
+                  "type": "string"
+                },
+                "fieldValue": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "fieldName",
+                "fieldValue"
+              ]
+            }
+          }
+        },
+        "required": [
+          "fieldsExtracted"
+        ],
+        "title": "Inputs"
+      },
+      "output": {
+        "type": "object",
+        "required": [
+          "subject",
+          "body"
+        ],
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "Generated email subject"
+          },
+          "body": {
+            "type": "string",
+            "description": "Generated email body text"
+          }
+        }
+      }
+    }
+  ]
+}

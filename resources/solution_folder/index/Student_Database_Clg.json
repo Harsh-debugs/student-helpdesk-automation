@@ -1,0 +1,27 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Student Database Clg",
+    "kind": "index",
+    "apiVersion": "ecs.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "Student Database Clg",
+      "description": "",
+      "indexConfigurationJson": "{\u0022Version\u0022:3,\u0022Provider\u0022:3,\u0022DataSource\u0022:{\u0022Type\u0022:10,\u0022Properties\u0022:{\u0022folderName\u0022:\u0022Shared\u0022,\u0022directoryPath\u0022:\u0022/My Drive/Agentic Automation Mastery Series/Day 2\u0022,\u0022leafFolderId\u0022:\u0022156UqDUFeR8I0IKN4ky45Z4uXiPWhXE42\u0022,\u0022fileNameGlob\u0022:\u0022**/*.xlsx\u0022,\u0022connectionId\u0022:\u00228ca89ed2-ed00-49e8-bf1d-c2ada34378a5\u0022,\u0022connectionName\u0022:\u00222305985@kiit.ac.in\u0022}}}",
+      "fileNameGlob": "XLSX",
+      "includeSubfolders": true,
+      "ingestionType": "Advanced"
+    },
+    "locks": [],
+    "key": "9cbc3b6b-fbbd-43c4-98b5-08de7290bead"
+  }
+}

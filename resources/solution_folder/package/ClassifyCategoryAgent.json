@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "ClassifyCategoryAgent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "1b7e2f6c-0b31-4141-88a9-5cf0086556c9",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "ClassifyCategoryAgent",
+      "description": null
+    },
+    "locks": [],
+    "key": "2bb9e929-a190-4866-b26c-b48c8efb512f"
+  }
+}

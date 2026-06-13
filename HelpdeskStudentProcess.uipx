@@ -1,0 +1,42 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "62c027ea-e1ce-458c-fb4f-08dec8e04286",
+  "Projects": [
+    {
+      "Type": "WebApp",
+      "ProjectRelativePath": "AdminApprovalApp/project.uiproj",
+      "Id": "1e63af6b-ae79-499b-a022-d84568759ae1"
+    },
+    {
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "AgenticFlow/project.uiproj",
+      "Id": "94eda28e-f138-4883-ade7-94e2bfeb4094"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "ClassifyCategoryAgent/project.uiproj",
+      "Id": "1b7e2f6c-0b31-4141-88a9-5cf0086556c9"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "DataExtractionAgent/project.uiproj",
+      "Id": "50e76bad-82f6-45ea-9ca8-042ed75bfbbd"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "MailResponseAgent/project.uiproj",
+      "Id": "57b2d29c-9fb8-49f6-9482-4bb03228828e"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "SendEmailResponse/project.uiproj",
+      "Id": "e0961baf-4958-47c4-b267-cf7ea8910ae1"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "StudentHelpdeskProcessor/project.uiproj",
+      "Id": "7cb320ad-eb42-4d02-b9ea-e34e4dcc9dfd"
+    }
+  ]
+}

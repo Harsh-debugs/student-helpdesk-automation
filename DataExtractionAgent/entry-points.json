@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "type": "agent",
+      "uniqueId": "ac8a47f1-8f58-4f1b-b340-7834296a2a78",
+      "input": {
+        "type": "object",
+        "properties": {
+          "categoryName": {
+            "type": "string",
+            "description": "The name of the category for data extraction"
+          },
+          "categoryExplanation": {
+            "type": "string",
+            "description": "Explanation or details about the category"
+          },
+          "studentEmail": {
+            "type": "string",
+            "description": "The email address of the student to search for"
+          }
+        },
+        "required": [
+          "categoryName",
+          "categoryExplanation",
+          "studentEmail"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "description": "The status of the query (Success, Student Not Found, or Pending)"
+          },
+          "studentEmail": {
+            "type": "string",
+            "description": "The email address of the student"
+          },
+          "category": {
+            "type": "string",
+            "description": "The category of the query"
+          },
+          "fieldsExtracted": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "fieldName": {
+                  "type": "string",
+                  "description": "Name of the extracted field"
+                },
+                "fieldValue": {
+                  "type": "string",
+                  "description": "Value of the extracted field"
+                }
+              }
+            },
+            "description": "Array of extracted fields and their values"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      }
+    }
+  ]
+}

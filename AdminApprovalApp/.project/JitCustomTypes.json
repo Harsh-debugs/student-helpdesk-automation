@@ -1,0 +1,88 @@
+{
+  "version": "3.0.0.0",
+  "bundleHash": "yrGyJbjiIkJ0nBtFfXZOnB3siIw0v2DUV0shSsj4FI",
+  "addedAssemblyNames": [],
+  "discardedAssemblyNames": [
+    "Apps.action.gG6elcepx3gg",
+    "Apps.form.HelpdeskRequestFormPage.gqgYzkpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.Expressions.MtUEabiyfG1dh7242QhTW54",
+    "Apps.form.HelpdeskRequestFormPage.gziSkpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.Expressions.NeWth14giyH1S4iHD4izjOb3",
+    "Apps.form.MainPage.Expressions.kMxaXD3dRE1LLOV312qsuc",
+    "Apps.form.MainPage.g0ufZbepx3gg",
+    "Apps.action.gyoNUgpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.Expressions.IoLAE1Dx2sF1YijLl25zIbz2",
+    "Apps.form.HelpdeskRequestFormPage.gWuYnpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.Expressions.nHLSb2IdF6M1B88dRuwLNR2"
+  ],
+  "discardedAssemblyReplacements": {
+    "Apps.action.gG6elcepx3gg": "Apps.action.gyoNUgpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.gqgYzkpx3gg": "Apps.form.HelpdeskRequestFormPage.gziSkpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.Expressions.MtUEabiyfG1dh7242QhTW54": "Apps.form.HelpdeskRequestFormPage.Expressions.NeWth14giyH1S4iHD4izjOb3",
+    "Apps.form.HelpdeskRequestFormPage.gziSkpx3gg": "Apps.form.HelpdeskRequestFormPage.gWuYnpx3gg",
+    "Apps.form.HelpdeskRequestFormPage.Expressions.NeWth14giyH1S4iHD4izjOb3": "Apps.form.HelpdeskRequestFormPage.Expressions.IoLAE1Dx2sF1YijLl25zIbz2",
+    "Apps.form.MainPage.Expressions.kMxaXD3dRE1LLOV312qsuc": null,
+    "Apps.form.MainPage.g0ufZbepx3gg": null,
+    "Apps.action.gyoNUgpx3gg": "Apps.action.gr28gMIDJ3gg",
+    "Apps.form.HelpdeskRequestFormPage.gWuYnpx3gg": "Apps.form.HelpdeskRequestFormPage.ghxe4MoDJ3gg"
+  },
+  "assembliesJitInfo": {
+    "Apps.form.MainPage.g0ufZbepx3gg": {
+      "createdAt": "2026-02-22T08:14:41.4827112+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.MainPage"
+      ],
+      "metadata": {
+        "ModelStableFormId": "id112f86456dd546729a55cd20056e6d99"
+      }
+    },
+    "Apps.action.gG6elcepx3gg": {
+      "createdAt": "2026-02-22T08:14:47.731023+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "__Action_ActionSchema.outcomes",
+        "action.ActionProperties"
+      ],
+      "metadata": {
+        "ModelStableFormId": "action"
+      }
+    },
+    "Apps.action.gyoNUgpx3gg": {
+      "createdAt": "2026-02-22T08:15:17.3081633+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "__Action_ActionSchema.outcomes",
+        "action.ActionProperties"
+      ],
+      "metadata": {
+        "ModelStableFormId": "action"
+      }
+    },
+    "Apps.form.HelpdeskRequestFormPage.gziSkpx3gg": {
+      "createdAt": "2026-02-22T08:15:44.8485672+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.HelpdeskRequestFormPage"
+      ],
+      "metadata": {
+        "ModelStableFormId": "id4c43c275cb3e4daa8c3fb90bc028c5a5"
+      }
+    },
+    "Apps.form.HelpdeskRequestFormPage.gWuYnpx3gg": {
+      "createdAt": "2026-02-22T08:16:05.1543502+00:00",
+      "providerName": "Apps",
+      "rootNamespace": "\u003Cundefined\u003E",
+      "typeNames": [
+        "Controls.HelpdeskRequestFormPage"
+      ],
+      "metadata": {
+        "ModelStableFormId": "id4c43c275cb3e4daa8c3fb90bc028c5a5"
+      }
+    }
+  }
+}

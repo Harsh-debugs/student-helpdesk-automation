@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "AgenticFlow",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "94eda28e-f138-4883-ade7-94e2bfeb4094",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "AgenticFlow",
+      "description": null
+    },
+    "locks": [],
+    "key": "dc60ef0e-fd76-4e09-8786-9999ccf4eeb5"
+  }
+}

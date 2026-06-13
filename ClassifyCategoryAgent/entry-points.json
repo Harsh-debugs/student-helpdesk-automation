@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "type": "agent",
+      "uniqueId": "21a59690-cd4c-4edf-bb88-3b93a182958b",
+      "input": {
+        "type": "object",
+        "properties": {
+          "email_content": {
+            "type": "string",
+            "description": "The full content of the student's email to be classified"
+          }
+        },
+        "required": [
+          "email_content"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "The classified category of the email"
+          },
+          "explanation": {
+            "type": "string",
+            "description": "A brief explanation for the classification"
+          }
+        },
+        "required": [
+          "category",
+          "explanation"
+        ]
+      }
+    }
+  ]
+}

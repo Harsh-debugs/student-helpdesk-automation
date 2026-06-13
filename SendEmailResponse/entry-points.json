@@ -1,0 +1,27 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "ba2e63dd-e590-4df8-bd82-bd9d2e4259c7",
+      "type": "Process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_StudentEmailId": {
+            "type": "string"
+          },
+          "in_MailSubject": {
+            "type": "string"
+          },
+          "in_MailBody": {
+            "type": "string"
+          }
+        },
+        "required": []
+      },
+      "output": null
+    }
+  ]
+}
